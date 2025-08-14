@@ -1,0 +1,49 @@
+{
+  "name": "@identic-plus/tactic",
+  "version": "0.1.0",
+  "description": "An abstract class implementing Identic's tactic API. Forked from passport-strategy.",
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "types": "./lib/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint",
+    "check-format": "prettier --check .",
+    "test": "mocha --check-leaks --global expect --require test/bootstrap/node --reporter spec test/**/*.test.js"
+  },
+  "author": "Daxton Garrard <daxton@squireblue.com>",
+  "contributors": [
+    "Jared Hanson <jaredhanson@gmail.com> (https://www.jaredhanson.me/)"
+  ],
+  "homepage": "https://identic.squireblue.com/",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/identic-plus/tactic.git"
+  },
+  "bugs": "https://github.com/identic-plus/tactic/issues",
+  "license": "MIT",
+  "keywords": [
+    "identic",
+    "tactic",
+    "passport",
+    "strategy",
+    "passport-strategy"
+  ],
+  "dependencies": {
+    "@types/express": "^5.0.3"
+  },
+  "devDependencies": {
+    "@typescript-eslint/parser": "^8.39.1",
+    "chai": "^5.2.1",
+    "eslint": "^9.33.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "mocha": "^11.7.1",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.2"
+  },
+  "engines": {
+    "node": ">= 18"
+  }
+}
